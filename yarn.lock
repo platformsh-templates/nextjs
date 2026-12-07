@@ -931,9 +931,9 @@ get-symbol-description@^1.1.0:
     get-intrinsic "^1.2.6"
 
 get-tsconfig@^4.10.0:
-  version "4.14.6"
-  resolved "https://registry.yarnpkg.com/get-tsconfig/-/get-tsconfig-4.14.6.tgz#e0a5db41e21b2e579864a534b5b7d5e31247c1c7"
-  integrity sha512-rAoS+bjL3OtXp9TsB5FQZc3qPh01/82Ymqn1/VQUvtp5f+rKIfxyKLm9ZcT5/lj5j1VAndqJUzMdxjjXe7GC+A==
+  version "4.14.7"
+  resolved "https://registry.yarnpkg.com/get-tsconfig/-/get-tsconfig-4.14.7.tgz#bc56d126392329319f2b1dd761305db0fd9f6a48"
+  integrity sha512-uT5DTS9DxGH3MRSl+tqgUAeHHOG9eiJQQS6U3fWoP3W2o3qeo8EZTGXVy97+/0RGZTykasxCr2coaVs/vGsujA==
   dependencies:
     resolve-pkg-maps "^1.0.0"
 
